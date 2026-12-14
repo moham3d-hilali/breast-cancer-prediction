@@ -2,7 +2,7 @@
 
 A machine learning web app that predicts whether a breast tumor is benign or malignant from cell measurements, built with scikit-learn and Streamlit.
 
-**Live demo:** ([link will be added soon](https://breast-cancer-prediction-ds8gpxugzmhjeaceyvhhwu.streamlit.app/))
+**Live demo:** [Try the app here](https://breast-cancer-prediction-ds8gpxugzmhjeaceyvhhwu.streamlit.app/)
 
 > Educational project only. Not a medical diagnosis tool.
 
@@ -20,3 +20,10 @@ A machine learning web app that predicts whether a breast tumor is benign or mal
 - `requirements.txt`: dependencies
 
 ## Run locally
+```bash
+pip install -r requirements.txt
+python -m streamlit run app.py
+```
+
+## Tech stack
+Python, pandas, NumPy, scikit-learn, Streamlit, joblib
